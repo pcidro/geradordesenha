@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Gerador de Senhas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <form id="password-form">
+    <img class="lock-img" src="img/lock.svg" alt="">
+
+    <h1>Gerador de senhas</h1>
+
+    <div class="box-tamanho">
+      <label for="length">Comprimento:</label>
+      <div class="slider-container">
+        <input type="range" id="length" min="4" max="20" value="4">
+        <span id="length-value">4</span>
+      </div>
+    </div>
+
+    <div class="seguranca-config">
+      <h3>Configurações de segurança:</h3>
+      <label>
+        <input type="checkbox" id="lowercase" checked>
+        <span class="special">a-z</span>Minúsculas
+      </label>
+
+      <label>
+        <input type="checkbox" id="uppercase" checked>
+        <span class="special">A-Z</span>Maiúsculas
+      </label>
+
+      <label>
+        <input type="checkbox" id="numbers" checked>
+        <span class="special">0-9</span>Números
+      </label>
+
+      <label>
+        <input type="checkbox" id="symbols">
+        <span class="special">#$%</span>Simbolos
+      </label>
+    </div>
+
+    <div class="botoes">
+      <button type="button" id="generate">
+        <img src="img/lightning.svg" alt="">
+        GERAR SENHA
+      </button>
+
+      <button type="button" id="copy">
+        <img src="img/copy.svg" alt="">
+        COPIAR SENHA
+      </button>
+    </div>
+
+    <input type="text" id="password" readonly>
+
+  </form>
+
+
+  <script src="script.js">
+
+  </script>
+
+</body>
+
+</html>
